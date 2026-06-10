@@ -1,0 +1,45 @@
+@import "tailwindcss";
+
+@import url('https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap');
+
+@theme {
+  --font-pixel: "Press Start 2P", system-ui;
+  --color-retro-bg: #111111;
+  --color-retro-panel: #222222;
+  --color-retro-green: #39ff14;
+  --color-retro-red: #ff003c;
+  --color-retro-blue: #00f0ff;
+  --color-retro-yellow: #ffff00;
+  --color-retro-text: #eaeaea;
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-pixel);
+  background-color: var(--color-retro-bg);
+  color: var(--color-retro-text);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Pixel art borders */
+.pixel-border {
+  border: 4px solid #fff;
+  box-shadow: 
+    4px 4px 0 #000,
+    -4px -4px 0 #555;
+  image-rendering: pixelated;
+}
+
+/* Scrollbar retro style */
+::-webkit-scrollbar {
+  width: 12px;
+}
+::-webkit-scrollbar-track {
+  background: var(--color-retro-bg);
+  border-left: 2px solid #555;
+}
+::-webkit-scrollbar-thumb {
+  background: #555;
+  border: 2px solid #fff;
+}
